@@ -62,10 +62,10 @@
 </head>
 <body>
   <div class="container">
-    <h1>🎯 شاهد 50 ثواني لفتح رابط التحميل</h1>
+    <h1>🎯 شاهد 50 ثانية لفتح رابط التحميل</h1>
 
     <iframe id="ytplayer"
-      src="https://www.youtube.com/embed/tjWH5xYZc00?enablejsapi=1&modestbranding=1&rel=0"
+      src="https://www.youtube.com/embed/X0JpI06z2E4?enablejsapi=1&modestbranding=1&rel=0"
       allow="autoplay; encrypted-media"
       allowfullscreen>
     </iframe>
@@ -76,7 +76,7 @@
   </div>
 
 <script>
-  // فتح pop-under عند أول نقرة في الصفحة
+  // فتح pop-under عند أول نقرة
   let popOpened = false;
   document.addEventListener('click', function handler() {
     if (!popOpened) {
@@ -95,9 +95,7 @@
 
   function onYouTubeIframeAPIReady() {
     player = new YT.Player('ytplayer', {
-      events: {
-        'onStateChange': onStateChange
-      }
+      events: { 'onStateChange': onStateChange }
     });
   }
 
@@ -128,9 +126,7 @@
     if (!adOpened) {
       e.preventDefault();
       adOpened = true;
-      // فتح الإعلان direct link في نافذة جديدة
       window.open('https://www.profitableratecpm.com/kk2sreib?key=86a7faa4aa1d66823d4b1941fcadcb6f', '_blank');
-      // تحويل لصفحة التحميل بعد ثانية
       setTimeout(() => {
         window.location.href = 'https://www.mediafire.com/file/c93z5ghrd3x6i69/%D9%83%D8%B4%D9%81_%D8%A7%D9%85%D8%A7%D9%83%D9%86_%D9%88%D9%87%D9%8A%D8%AF%D8%B4%D9%88%D8%AA_%D9%88%D9%82%D9%88%D8%A9_%D8%A7%D9%84%D8%A7%D8%B5%D8%A7%D8%A8%D8%A9_%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9_64_%D8%A8%D8%AA_%23FR3OON.zip/file';
       }, 1000);
